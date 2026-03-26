@@ -1,6 +1,6 @@
 # CrowdSense-AI 🧠
 
-> Real-time people counting and crowd density analysis using YOLOv8 instance segmentation, ByteTrack, and zone-based monitoring — built for surveillance, safety, and smart city applications.
+> Real-time people counting and crowd density analysis using YOLOv8 instance segmentation, ByteTrack, and zone-based monitoring built for surveillance, safety, and smart city applications.
 
 ![Python](https://img.shields.io/badge/Python-3.10+-blue?style=flat-square&logo=python)
 ![YOLOv8](https://img.shields.io/badge/YOLOv8-Segmentation-purple?style=flat-square)
@@ -12,9 +12,9 @@
 
 ## Overview
 
-CrowdSense-AI is a computer vision pipeline that goes beyond simple bounding-box detection. It uses **instance segmentation masks** to identify each individual person in a scene, assigns **persistent tracking IDs** via ByteTrack, counts people across **custom ROI zones**, and builds a **cumulative density heatmap** — all rendered live onto the output video with a multi-element HUD.
+CrowdSense-AI is a computer vision pipeline that goes beyond simple bounding-box detection. It uses **instance segmentation masks** to identify each individual person in a scene, assigns **persistent tracking IDs** via ByteTrack, counts people across **custom ROI zones**, and builds a **cumulative density heatmap** all rendered live onto the output video with a multi-element HUD.
 
-This project is part of the **Week 2 — Instance Segmentation & Tracking** series of my LinkedIn AI Portfolio roadmap.
+This project is part of the **Week 2 Instance Segmentation & Tracking** series of my LinkedIn AI Portfolio roadmap.
 
 ---
 
@@ -22,7 +22,7 @@ This project is part of the **Week 2 — Instance Segmentation & Tracking** seri
 
 | Annotated Output | Density Heatmap |
 |:---:|:---:|
-| ![annotated](assets/annotated_sample.png) | ![heatmap](assets/heatmap_sample.png) |
+| ![annotated](assests/crowd_analytics.png) | ![heatmap](assests/crowd_heatmap.png) |
 
 > HUD elements: live stats panel (top-left), density heatmap PiP (top-right), crowd signal indicators (bottom-left), ROI + zone boundaries overlaid on frame.
 
@@ -46,12 +46,9 @@ This project is part of the **Week 2 — Instance Segmentation & Tracking** seri
 ```
 CrowdSense-AI/
 │
-├── assets/                         # Sample output images
-│   ├── annotated_sample.png        # Annotated video frame with HUD
-│   └── heatmap_sample.png          # Cumulative density heatmap
-│
-├── input_samples/                  # Sample input videos for testing
-│   └── crowd_sample.mp4
+├── assests/                         # Sample output images
+│   ├── crowd_analytics.png        # Signal frame with HUD
+│   └── crowd_heatmap.png          # Cumulative density heatmap
 │
 ├── notebooks/                      # Main Kaggle/Colab notebook
 │   └── crowdsense_ai.ipynb
@@ -70,8 +67,8 @@ CrowdSense-AI/
 ### 1. Clone the repo
 
 ```bash
-git clone https://github.com/QadeerDev/CrowdSense-AI.git
-cd CrowdSense-AI
+git clone https://github.com/QadeerDev/Crowdsense_AI-using-Open-Cv.git
+cd Crowdsense_AI-using-Open-Cv
 ```
 
 ### 2. Install dependencies
@@ -220,8 +217,6 @@ This project is **Day 1 of Week 2** in a structured computer vision roadmap:
 - **Week 2 — Instance Segmentation & Tracking**
   - **Day 1: People counting in crowded areas (YOLOv8x-seg) ← this project**
 
-Follow along on [LinkedIn](https://www.linkedin.com/in/your-profile) | [GitHub](https://github.com/QadeerDev)
-
 ---
 
 ## License
@@ -258,10 +253,6 @@ SOFTWARE.
 
 **Muhammad Qadeer**
 AI/ML Engineer | Computer Vision Researcher | GIFT University
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/your-profile)
-[![GitHub](https://img.shields.io/badge/GitHub-QadeerDev-black?style=flat-square&logo=github)](https://github.com/QadeerDev)
-[![Kaggle](https://img.shields.io/badge/Kaggle-Profile-20BEFF?style=flat-square&logo=kaggle)](https://www.kaggle.com/your-profile)
 
 ---
 
